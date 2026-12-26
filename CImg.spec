@@ -4,9 +4,9 @@
 
 Summary:	Tools for advanced image processing
 Name:		cimg
-Version:		4.1.0
+Version:		4.1.1
 Release:		1
-License:		CeCILL
+License:		CECILL-2.0
 Group:	Graphics/Utilities
 Url:		https://cimg.eu/
 Source0:	https://cimg.eu/files/%{oname}_%{version}.zip
@@ -41,14 +41,14 @@ This package contains example tools based on the CImg source library.
 #-----------------------------------------------------------------------------
 
 %package devel
-Summary:		Library for advanced image processing (development files)
+Summary:	Library for advanced image processing (development files)
 Group:	Development/C
 Provides:	%{name}-devel = %{version}-%{release}
 
 %description devel
 This package contains the development files for the CImg library. It is needed
-to compile programes which use functions of the CImg library.
-Note that this package doe not contain a dynamic library. The whole library
+to compile programs which use the functions of the CImg library.
+Note that this package does not contain a dynamic library. The whole library
 code is in the CImg.h file which is in this package.
 
 %files devel
